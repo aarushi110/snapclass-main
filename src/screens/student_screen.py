@@ -54,7 +54,7 @@ def student_dashboard():
 
         stats_map[sid]['total'] += 1
 
-        if logs.get('is_present'):
+        if log.get('is_present'):
             stats_map[sid] ['attended'] += 1
 
     cols = st.columns(2)
@@ -69,7 +69,7 @@ def student_dashboard():
             def unenroll_button():
                 if st.button("Unenroll from this course", type='tertiary', width='stretch', icon=':material/delete_forever:'):
                     unenroll_student_to_subject(student_id, sid)
-                    st.toast(f'Unenrolled from {sub['name']} successfully!')
+                    st.toast(f"Unenrolled from {sub['name']} successfully!")
                     st.rerun()
 
             subject_card(
