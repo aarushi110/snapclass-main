@@ -1,0 +1,26 @@
+#For Front-End Development
+streamlit
+#Utilities
+numpy
+pandas
+
+#Face Recognition
+scikit-learn
+dlib-bin
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+#Database
+supabase
+bcrypt
+
+#For QR Code
+segno
+
+#For Image Pre-Processing
+pillow
+
+
+
+librosa
+resemblyzer
